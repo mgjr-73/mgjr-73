@@ -21,6 +21,7 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 
 ## Project Areas
 - [Security Operations & Incident Response](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/SOC-IR)
+   - [Shortcut: Alerts Investigated](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/SOC-IR/Alerts_Investigated) 
 - [AI Security](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/AI-Security)
 - [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/CTFs)
 - [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/Lab_Environments)
