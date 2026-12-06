@@ -16,4 +16,5 @@ A former manager once described me as a "hound dog" when it comes to getting thi
 
 Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident Response.
 
-
+## Certifications
+![GCIH](https://img.shields.io/badge/GIAC-GCIH-gold) ![GSEC](https://img.shields.io/badge/GIAC-GSEC-gold) ![SEC+](https://img.shields.io/badge/CompTIA-Security+-red) ![SOCOA I](https://img.shields.io/badge/BCRCyber-SOCOA_I-1E90FF) 
