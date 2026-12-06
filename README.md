@@ -20,20 +20,20 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 ![GCIH](https://img.shields.io/badge/GIAC-GCIH-gold) ![GSEC](https://img.shields.io/badge/GIAC-GSEC-gold) ![SEC+](https://img.shields.io/badge/CompTIA-Security+-red) ![SOCOA I](https://img.shields.io/badge/BCRCyber-SOCOA_I-1E90FF) 
 
 ## Project Areas
-- [Security Operations & Incident Response](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/SOC-IR)
-   - [Shortcut: Alerts Investigated](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/SOC-IR/Alerts_Investigated) 
-- [AI Security](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/AI-Security)
-- [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/CTFs)
-- [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/Lab_Environments)
+- [Security Operations & Incident Response](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/SOC-IR)
+   - [Shortcut: Alerts Investigated](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/SOC-IR/Alerts_Investigated) 
+- [AI Security](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/AI-Security)
+- [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/CTFs)
+- [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/Lab_Environments)
 
 ## Tools and Frameworks Exposure
 | SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security |
 |---|---|---|---|---|---|---|
-| Splunk | Cisco FMC/FTD | VirustTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
-| Wazuh | MS Defender XDR | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
-|| Snort | Talos Threat Intel | NIST Incident Response | KQL | VMWare ||
-|| CyberChef | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
-|| WireShark | Shodan ||| Docker ||
-|| Nessus ||||Raspberry Pi ||
-||||||Jenkins||
-||||||Confluence||
+| Splunk | Cisco FMC/FTD | VirusTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
+| Wazuh | MS Defender XDR | AbuseIPDB | Cyber Kill Chain | Bash | Linux | |
+| | Snort | Talos Threat Intel | NIST Incident Response | KQL | VMware | |
+| | CyberChef | IBM X-Force | SANS PICERL | SPL | VirtualBox | |
+| | Wireshark | Shodan | | | Docker | |
+| | Nessus | | | | Raspberry Pi | |
+| | | | | | Jenkins | |
+| | | | | | Confluence | |
