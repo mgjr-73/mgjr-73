@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Mario, pleased to meet you!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mario-gozum-8575126a/) &nbsp;&nbsp; [![Blog](https://img.shields.io/badge/CyberSec_Review-4169E1?logo=wordpress)](https://secplusreview.wordpress.com/)
 
-<!--
-**mgjr-73/mgjr-73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm building toward a career in information security, with an emphasis on investigation, evidence analysis, and understanding adversary behavior.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This repository documents that development through hands-on labs, security investigations, and technical projects. It reflects my ongoing effort to strengthen practical skills, develop sound investigative habits, and apply security concepts in realistic environments.
+
+## Background
+
+My professional background spans software engineering, accounting, and operations. In software engineering, I've developed experience with test automation, scripting, and investigating pipeline issues. My previous roles in accounting and operational environments have also strengthened my analytical, problem-solving, and communication skills.
+
+A former manager once described me as a "hound dog" when it comes to getting things done. I track, investigate, dig deeper, and know when to pivot. That mindset is what I'm bringing to a Security Analyst seat.
+
+## Career Objective
+
+Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident Response.
+
+
