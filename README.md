@@ -28,9 +28,9 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 ## Tools and Frameworks Exposure
 | SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security
 |---|---|---|---|---|---|---|
-| Splunk | MS Defender XDR | VirustTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
-| Wazuh | CyberChef | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
-|| WireShark | Talos Threat Intel | NIST Incident Response | KQL | VMWare ||
-|| Nessus | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
-||  | Shodan ||| Docker ||
-||  ||||Raspberry Pi ||
+| Splunk | Cisco FMC/FTD | VirustTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
+| Wazuh | MS Defender XDR | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
+|| Snort | Talos Threat Intel | NIST Incident Response | KQL | VMWare ||
+|| CyberChef | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
+|| WireShark | Shodan ||| Docker ||
+|| Nessus ||||Raspberry Pi ||
