@@ -18,3 +18,9 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 
 ## Certifications
 ![GCIH](https://img.shields.io/badge/GIAC-GCIH-gold) ![GSEC](https://img.shields.io/badge/GIAC-GSEC-gold) ![SEC+](https://img.shields.io/badge/CompTIA-Security+-red) ![SOCOA I](https://img.shields.io/badge/BCRCyber-SOCOA_I-1E90FF) 
+
+## Cybersecurity Project Areas
+- [Security Operations & Incident Response](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/SOC-IR)
+- [AI Security](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/AI-Security)
+- [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/CTFs)
+- [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/Lab_Environments)
