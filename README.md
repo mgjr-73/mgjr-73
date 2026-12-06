@@ -26,7 +26,7 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 - [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/Lab_Environments)
 
 ## Tools and Frameworks Exposure
-| SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security
+| SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security |
 |---|---|---|---|---|---|---|
 | Splunk | Cisco FMC/FTD | VirustTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
 | Wazuh | MS Defender XDR | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
@@ -34,3 +34,5 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 || CyberChef | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
 || WireShark | Shodan ||| Docker ||
 || Nessus ||||Raspberry Pi ||
+||||||Jenkins||
+||||||Confluence||
