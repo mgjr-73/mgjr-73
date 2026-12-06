@@ -26,7 +26,7 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 - [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/CTFs)
 - [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/Lab_Environments)
 
-## Tools and Frameworks Exposure
+## Tools and Frameworks
 | SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security |
 |---|---|---|---|---|---|---|
 | Splunk | Cisco FMC/FTD | VirusTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
