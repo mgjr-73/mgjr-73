@@ -32,5 +32,5 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 | Wazuh | CyberChef | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
 || WireShark | Talos Threat Intel | NIST Incident Response | KQL | VMWare ||
 || Nessus | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
-||  | Shodan || Docker ||
-||  |||Raspberry Pi ||
+||  | Shodan ||| Docker ||
+||  ||||Raspberry Pi ||
