@@ -1,5 +1,5 @@
 ## Hi, I'm Mario, pleased to meet you!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mario-gozum-8575126a/) &nbsp;&nbsp; [![Blog](https://img.shields.io/badge/CyberSec_Review-4169E1?logo=wordpress)](https://secplusreview.wordpress.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mario-gozum-8575126a/) &nbsp;&nbsp; [![Blog](https://img.shields.io/badge/Blog-CyberSec_Review-4169E1?logo=wordpress)](https://secplusreview.wordpress.com/)
 
 
 I'm building toward a career in information security, with an emphasis on investigation, evidence analysis, and understanding adversary behavior.
@@ -24,3 +24,13 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 - [AI Security](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/AI-Security)
 - [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/CTFs)
 - [Lab Environments](https://github.com/mgjr-73/cybersecurity-portfolio/blob/main/Lab_Environments)
+
+## Tools and Frameworks Exposure
+| SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security
+|---|---|---|---|---|---|---|
+| Splunk | MS Defender XDR | VirustTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
+| Wazuh | CyberChef | AbuseIPdb | Cyber Kill Chain | Bash | Linux ||
+|| WireShark | Talos Threat Intel | NIST Incident Response | KQL | VMWare ||
+|| Nessus | IBM X-Force | SANS Incident Response | SPL | VirtualBox ||
+||  | Shodan || Docker ||
+||  |||Raspberry Pi ||
