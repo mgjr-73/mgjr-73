@@ -27,14 +27,16 @@ Join a Security Operations Center (SOC) as an Analyst, with a focus on Incident 
 - [Capture The Flag (CTF)](https://github.com/mgjr-73/cybersecurity-portfolio/tree/main/CTFs)
 
 
-## Tools and Frameworks
-| SIEM | DFIR/Security Tools | OSINT/Threat Intel | Frameworks | Lang/Script | OS/Platforms | AI Security |
-|---|---|---|---|---|---|---|
-| Splunk | Cisco FMC/FTD | VirusTotal | MITRE ATT&CK | Python | Windows | AI Supply Chain |
-| Wazuh | MS Defender XDR | AbuseIPDB | Cyber Kill Chain | Bash | Linux | |
-| | Snort | Talos Threat Intel | NIST Incident Response | KQL | VMware | |
-| | CyberChef | IBM X-Force | SANS PICERL | SPL | VirtualBox | |
-| | Wireshark | Shodan | | | Docker | |
-| | Nessus | | | | Raspberry Pi | |
-| | | | | | Jenkins | |
-| | | | | | Confluence | |
+## Technical Skills
+| Category| Technologies & Frameworks | 
+|---|---|
+|SIEM / Detection Engineering|Splunk, Wazuh, Snort|
+|Network / Endpoint Security|Wireshark, Cisco FMC/FTD, Microsoft Defender XDR|
+|DFIR / Security Analysis| CyberChef, Nessus, Burp Suite|
+|OSINT/Threat Intelligence|VirusTotal, AbuseIPDB, Cisco Talos, IBM X-Force, Shodan|
+|Frameworks / Methodologies|MITRE ATT&CK, Cyber Kill Chain, NIST Incident Response, SANS PICERL|
+|Languages/Query|Python, Bash, KQL, SPL|
+|AI Security|AI Supply Chain|
+|Systems / Platforms|Windows, Linux, MacOS, VMware, VirtualBox, Docker, Raspberry Pi, Jenkins, Confluence|
+
+
